@@ -1,0 +1,9 @@
+Cognisign.v2i.yolov8.zip
+runs.rar
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+v1.mov
+Python.db
+config/Audio-Speech-To-Sign-Language-Converter-master/db.sqlite3
